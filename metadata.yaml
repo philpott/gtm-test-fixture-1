@@ -1,0 +1,4 @@
+homepage: "https://github.com/philpott/gtm-test-fixture-1"
+versions:
+  - sha: main
+    changeNotes: Initial synthetic release.
